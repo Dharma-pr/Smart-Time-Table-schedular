@@ -1,0 +1,17 @@
+# Logs
+api/api.log
+*.log
+
+# VS Code settings
+.vscode/
+
+# Local cache / Agent data
+.agents/
+.gemini/
+scratch/
+walkthrough.md
+implementation_plan.md
+task.md
+
+# Database config variations
+config.local.php
